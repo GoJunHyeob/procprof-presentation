@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+procprof/procprof
+procprof/*.csv
+procprof/demo-capture/
+*.aux
+*.log
+*.out
+*.toc
