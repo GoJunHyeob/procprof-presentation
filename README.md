@@ -52,4 +52,4 @@ head -n 4 interrupt.csv
 make test
 ```
 
-각 인스턴스는 서로 다른 파일을 사용합니다. SIGINT 이후 완성된 CSV 행은 유지되며 직접 만든 자식은 종료·회수합니다. CSV 쓰기 실패 중 부분 행이 남을 수 있습니다. [시연 동영상 보기 또는 다운로드](demo/procprof-demo.mp4) (실제 터미널 녹화, 음성 없음).
+각 인스턴스는 서로 다른 파일을 사용합니다. SIGINT 이후 완성된 CSV 행은 유지되며 직접 만든 자식은 종료·회수합니다. CSV 쓰기 실패 중 부분 행이 남을 수 있습니다. [시연 동영상 보기 또는 다운로드](https://drive.google.com/file/d/1YMf6_9_tbe2SCEReQeQZtDNWzedMGsfy/view?usp=drivesdk) (실제 터미널 녹화, 음성 없음).
