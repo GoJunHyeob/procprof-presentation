@@ -4,16 +4,15 @@ Linux 프로세스 하나의 CPU, RSS 메모리, I/O 사용량을 주기적으�
 
 ## 빠른 실행
 
-Ubuntu에서 GCC, make, Python 3가 설치된 상태로:
+Ubuntu에서 GCC와 make가 설치된 상태로 (외부 라이브러리 없음):
 
 ```bash
 make
 ./procprof --interval-ms 250 --output demo.csv -- /bin/sleep 2
 head -n 5 demo.csv
-make test
 ```
 
-이미 실행 중인 프로세스를 관찰하려면 `./procprof --pid PID --interval-ms 250 --output pid-demo.csv`를 사용합니다. 옵션과 기능, 테스트 명세는 `docs/고준협_spec.xlsx`에서 확인할 수 있습니다.
+이미 실행 중인 프로세스를 관찰하려면 `./procprof --pid PID --interval-ms 250 --output pid-demo.csv`를 사용합니다. 옵션과 기능, 테스트 명세는 `docs/고준협_spec.xlsx`에서 확인할 수 있습니다. Test 시트의 I열은 실제 결과, J열은 통과 여부이며 오른쪽으로 스크롤하면 볼 수 있습니다. 이 결과는 테스트 폴더를 제거하기 전 수행한 검증 기록입니다. 현재 저장소에는 자동 테스트 실행 파일이 없습니다.
 
 ## 발표 자료
 
@@ -48,8 +47,6 @@ wc -l concurrent-a.csv concurrent-b.csv
 # 중단: 아래 명령을 실행하고 약 1초 후 Ctrl+C
 ./procprof --interval-ms 200 --output interrupt.csv -- /bin/sleep 60
 head -n 4 interrupt.csv
-# 자동 테스트 10개
-make test
 ```
 
 각 인스턴스는 서로 다른 파일을 사용합니다. SIGINT 이후 완성된 CSV 행은 유지되며 직접 만든 자식은 종료·회수합니다. CSV 쓰기 실패 중 부분 행이 남을 수 있습니다. [시연 동영상 보기 또는 다운로드](https://drive.google.com/file/d/1YMf6_9_tbe2SCEReQeQZtDNWzedMGsfy/view?usp=drivesdk) (실제 터미널 녹화, 음성 없음).
