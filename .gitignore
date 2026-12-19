@@ -1,9 +1,9 @@
 .env
 .env.*
 !.env.example
-procprof/procprof
-procprof/*.csv
-procprof/demo-capture/
+/procprof
+/*.csv
+/demo-capture/
 *.aux
 *.log
 *.out

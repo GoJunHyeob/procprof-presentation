@@ -7,18 +7,17 @@ Linux 프로세스 하나의 CPU, RSS 메모리, I/O 사용량을 주기적으�
 Ubuntu에서 GCC, make, Python 3가 설치된 상태로:
 
 ```bash
-cd procprof
 make
 ./procprof --interval-ms 250 --output demo.csv -- /bin/sleep 2
 head -n 5 demo.csv
 make test
 ```
 
-이미 실행 중인 프로세스를 관찰하려면 `./procprof --pid PID --interval-ms 250 --output pid-demo.csv`를 사용합니다. 옵션과 기능, 테스트 안내는 [`procprof/README.md`](procprof/README.md)를 참고하세요.
+이미 실행 중인 프로세스를 관찰하려면 `./procprof --pid PID --interval-ms 250 --output pid-demo.csv`를 사용합니다. 옵션과 기능, 테스트 안내는 [`docs/프로그램_상세안내.md`](docs/프로그램_상세안내.md)를 참고하세요.
 
 ## 발표 자료
 
-- [최종 시연 발표자료](고준협_procprof_최종시연_발표자료.pptx)
+- [최종 시연 발표자료](slides/고준협_procprof_최종시연_발표자료.pptx)
 - [실제 터미널 캡처 6장](screenshots/)
 
 발표자료의 터미널 화면은 Ubuntu에서 실제 실행한 장면을 캡처했습니다. PID나 측정 수치는 다시 실행하면 달라질 수 있습니다.
@@ -33,7 +32,7 @@ make test
 
 ## 시연 절차
 
-`cd procprof && make` 실행 후 아래 명령을 각각 실행합니다. 결과 파일 이름은 기존 파일을 덮어쓰므로 새로운 경로를 사용하세요.
+저장소의 최상위 폴더에서 `make` 실행 후 아래 명령을 각각 실행합니다. 결과 파일 이름은 기존 파일을 덮어쓰므로 새로운 경로를 사용하세요.
 
 ```bash
 # 정상 실행과 CSV 확인
