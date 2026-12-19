@@ -13,7 +13,7 @@ head -n 5 demo.csv
 make test
 ```
 
-이미 실행 중인 프로세스를 관찰하려면 `./procprof --pid PID --interval-ms 250 --output pid-demo.csv`를 사용합니다. 옵션과 기능, 테스트 안내는 [`docs/프로그램_상세안내.md`](docs/프로그램_상세안내.md)를 참고하세요.
+이미 실행 중인 프로세스를 관찰하려면 `./procprof --pid PID --interval-ms 250 --output pid-demo.csv`를 사용합니다. 옵션과 기능, 테스트 명세는 `docs/고준협_spec.xlsx`에서 확인할 수 있습니다.
 
 ## 발표 자료
 
