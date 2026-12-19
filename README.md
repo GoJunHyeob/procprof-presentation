@@ -20,9 +20,6 @@ make test
 
 - [최종 시연 발표자료](고준협_procprof_최종시연_발표자료.pptx)
 - [실제 터미널 캡처 6장](screenshots/)
-- [슬라이드별 발표 대본](procprof/docs/시연_발표대본.md)
-- [발표 당일 시연 실행 안내](procprof/docs/시연_실행안내.md)
-- [예상 질문과 답변](procprof/docs/질의응답.md)
 
 발표자료의 터미널 화면은 Ubuntu에서 실제 실행한 장면을 캡처했습니다. PID나 측정 수치는 다시 실행하면 달라질 수 있습니다.
 

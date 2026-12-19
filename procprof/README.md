@@ -29,8 +29,6 @@ CSV 열은 `elapsed_ms,pid,cpu_percent,rss_kib,read_bytes,write_bytes`입니다.
 - `docs/설계_검증.md`: 설계 수정, ID 추적, 실행 결과
 - `docs/기초학습.md`: 운영체제·시스템 호출·측정 지표 기초
 - `docs/코드해설.md`: 파일·함수·두 실행 모드 설명
-- `docs/시연_발표대본.md`: 20장 발표 대본과 시연 절차
-- `docs/질의응답.md`: 예상 질문 50개
 
 ## 종료와 오류
 
